@@ -50,4 +50,4 @@
   * change some of the UI to make the program easier to use
   * add more data validation
 *Shrishty:
-  *Work a little more on the UI testing
+  * Work a little more on the UI testing
