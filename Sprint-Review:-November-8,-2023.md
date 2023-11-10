@@ -37,5 +37,6 @@
   * Worked on sprint planning 
 
 # To-do:
-* In upcoming week, will work on barcode scan
-* Planning to implement tags next week.
+* Minjae: In upcoming week, will work on barcode scan
+* Melody: Planning to implement tags next week.
+* Jacob: Continue working on the database 
