@@ -37,10 +37,15 @@
   * Worked on sprint planning 
 
 # Goals:
-* Minjae: In upcoming week, will work on barcode scan
-* Melody: Planning to implement tags next week.
-* Jacob: Continue working on the database 
-* Maria: Implement the total value of items in the list
-* Michael: Finish up up the filter by description which is buggy 
-          ,change some of the UI to make the program easier to use
-          ,add more data validation
+* Minjae: 
+  * In upcoming week, will work on barcode scan
+* Melody: 
+  * Planning to implement tags next week.
+* Jacob: 
+  * Continue working on the database 
+* Maria: 
+  * Implement the total value of items in the list
+* Michael: 
+  * Finish up up the filter by description which is buggy 
+  * change some of the UI to make the program easier to use
+  * add more data validation
