@@ -40,3 +40,4 @@
 * Minjae: In upcoming week, will work on barcode scan
 * Melody: Planning to implement tags next week.
 * Jacob: Continue working on the database 
+* Maria: Implement the total value of items in the list
