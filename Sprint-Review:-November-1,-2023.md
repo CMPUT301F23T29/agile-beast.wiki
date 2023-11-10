@@ -30,6 +30,6 @@
 * Shrishty:
   * been really really sick this week so didn't get to do anything. But hopefully can recover enough to start some coding (spoiler alert….did not)
 
-# Goals
+# Goals:
 * Minjae: Work on barcode scan 
 * Melody: Finish displaying basic item details (excluding photos and tags)
