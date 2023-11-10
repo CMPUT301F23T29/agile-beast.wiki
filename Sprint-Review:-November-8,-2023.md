@@ -49,5 +49,5 @@
   * Finish up up the filter by description which is buggy 
   * change some of the UI to make the program easier to use
   * add more data validation
-*Shrishty:
+* Shrishty:
   * Work a little more on the UI testing
