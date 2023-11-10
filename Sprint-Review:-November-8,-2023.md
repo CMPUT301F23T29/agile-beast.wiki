@@ -36,7 +36,7 @@
   * Still sick, but have been working on UI testing with Minjae
   * Worked on sprint planning 
 
-# To-do:
+# Goals:
 * Minjae: In upcoming week, will work on barcode scan
 * Melody: Planning to implement tags next week.
 * Jacob: Continue working on the database 
