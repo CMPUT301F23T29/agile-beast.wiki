@@ -31,6 +31,8 @@
 * Minjae: 
 
 * Melody: 
+  * Working on the tags
+  * Implementing the login/sign-up page 
 
 * Jacob: 
   * UI testing
