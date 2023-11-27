@@ -42,6 +42,8 @@
   * UI testing
 
 * Maria: 
+  * Getting the UI to fit better on the phone screen
+  * Deleting photos
 
 * Michael: 
   * Implementing text recognition for the serial number
