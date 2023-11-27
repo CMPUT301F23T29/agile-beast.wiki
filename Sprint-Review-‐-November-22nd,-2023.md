@@ -21,6 +21,9 @@
   * Got the UI to fit on a phone screen
 
 * Michael: 
+  * Cleaned up the UI
+  * Fixed bugs
+  * Cleaning up the data to add to the database
 
 
 * Shrishty:
@@ -29,6 +32,7 @@
 
 # Goals:
 * Minjae: 
+  * Finish implementing tags with the database
 
 * Melody: 
   * Working on the tags
@@ -40,6 +44,8 @@
 * Maria: 
 
 * Michael: 
+  * Implementing text recognition for the serial number
+  * More data cleaning to add the data to the database 
 
 * Shrishty:
   * UI testing and fixing the wiki 
