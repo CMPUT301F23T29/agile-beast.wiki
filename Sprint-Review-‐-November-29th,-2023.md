@@ -46,5 +46,6 @@
 * Shrishty: 
   * UI testing
   * Updating UML diagram
+  * Re-organize the wiki
   * Work on the presentation
 
