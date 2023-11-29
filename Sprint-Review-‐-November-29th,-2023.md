@@ -8,7 +8,9 @@
 
 # Progress: 
 * Minjae: 
-  *  
+  * Connected the tags to the database
+  * Connected the login page to the database
+  * Fixed some bugs
 
 * Jacob:
   * UI testing for add/delete/item
@@ -27,7 +29,8 @@
 
 # Goals:
 * Minjae: 
-  * 
+  * Refactor DatabaseController
+  * Work on any remaining bugs
 
 * Jacob: 
   *
