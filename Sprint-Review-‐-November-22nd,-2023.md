@@ -37,6 +37,7 @@
 * Melody: 
   * Working on the tags
   * Implementing the login/sign-up page 
+  * Working on the profile page
 
 * Jacob: 
   * UI testing
