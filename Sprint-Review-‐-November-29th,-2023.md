@@ -44,7 +44,7 @@
   * Work on the presentation
 
 * Michael:
-  * 
+  * Fixing bugs
 
 * Shrishty: 
   * UI testing
