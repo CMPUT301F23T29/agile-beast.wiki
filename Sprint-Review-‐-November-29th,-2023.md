@@ -33,7 +33,7 @@
   * Work on any remaining bugs
 
 * Jacob: 
-  *
+  * UI testing
 
 * Melody: 
   * Updating UI storyboard sequences
