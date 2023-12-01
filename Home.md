@@ -16,7 +16,8 @@ This is the Wiki for the CMPUT 301 Project made by Team 29 during the Fall 2023 
 * [Product Backlog](https://github.com/CMPUT301F23T29/agile-beast/issues)
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F23T29/agile-beast/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 * [UML Diagram](https://github.com/CMPUT301F23T29/agile-beast/wiki/UML-Diagram)
-* Sprint Review: 
+
+### Sprint Review:
   * [Sprint Review ‐ November 1st, 2023](https://github.com/CMPUT301F23T29/agile-beast/wiki/Sprint-Review-%E2%80%90-November-1st,-2023)
   * [Sprint Review ‐ November 8th 2023](https://github.com/CMPUT301F23T29/agile-beast/wiki/Sprint-Review-%E2%80%90-November-8th-2023)
   * [Sprint Review ‐ November 14th, 2023](https://github.com/CMPUT301F23T29/agile-beast/wiki/Sprint-Review-%E2%80%90-November-14th,-2023)
