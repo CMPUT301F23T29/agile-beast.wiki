@@ -12,6 +12,8 @@ This is the Wiki for the CMPUT 301 Project made by Team 29 during the Fall 2023 
 
 
 ## Project Development
+
+### Initial project sketch
 * [CRC-Cards (Object-Oriented Analysis)](https://github.com/CMPUT301F23T29/agile-beast/wiki/CRC-Cards)
 * [Product Backlog](https://github.com/CMPUT301F23T29/agile-beast/issues)
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F23T29/agile-beast/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
