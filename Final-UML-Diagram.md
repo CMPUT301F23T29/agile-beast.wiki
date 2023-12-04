@@ -1,3 +1,4 @@
 # Final UML Diagram
 
-![Final UML diagram](https://github.com/CMPUT301F23T29/agile-beast/assets/122394155/a0664da9-8722-4c66-b986-037736abf079)
+
+![com example team29project-min-min6 (1)](https://github.com/CMPUT301F23T29/agile-beast/assets/122394155/4e866d1a-3912-4c00-b9e3-0cb9159f99e1)
